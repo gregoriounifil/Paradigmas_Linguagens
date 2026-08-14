@@ -1,17 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace atv_1
+﻿namespace atv_1
 {
-    internal class CalculoDistancia
+    public class CalculoDistancia
     {
-        public SomarKilometragens(double KmInicial, double KmFinal)
+        public double SomarKilometragens(double inicial, double final)
         {
-            double distancia = KmFinal - KmInicial;
-            return distancia;
+            return final - inicial;
         }
     }
 }
